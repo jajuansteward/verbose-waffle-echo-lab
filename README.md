@@ -1,8 +1,10 @@
 # verbose-waffle-echo-lab
-> production app
+> a static front end web app via GCP
 
-check out my app: https://jajuan.barrycumbie.com
+production app: https://jajuan.barrycumbie.com
 
 [repo] (repo url)
 
 by [jajuan](https://github.com/jajuansteward)
+
+GCP IP address: 34.72.193.41
