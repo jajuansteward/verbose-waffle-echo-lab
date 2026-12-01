@@ -1,5 +1,5 @@
 # verbose-waffle-echo-lab
-> about the app
+> production app
 
 check out my app: https://jajuan.barrycumbie.com
 
